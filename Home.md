@@ -108,7 +108,7 @@ robot.move(10)
 robot.rotate(90)
 display("Movement complete!")
 display(robot)
----
+```
 
 ## Roadmap
 
